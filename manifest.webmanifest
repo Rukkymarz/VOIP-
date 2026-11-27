@@ -1,0 +1,13 @@
+{
+  "name": "Ringline",
+  "short_name": "Ringline",
+  "description": "A calm calling and messaging interface for your Asterisk line.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f3ed",
+  "theme_color": "#18352b",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
